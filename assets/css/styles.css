@@ -1,0 +1,147 @@
+:root {
+  --microcash-green: #39c000;
+  --neutral-dark: #333333;
+  --neutral-light: #f5f5f5;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--neutral-light);
+  color: var(--neutral-dark);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* 🔹 Logo */
+.logo {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.logo img {
+  max-width: 200px;
+  height: auto;
+}
+
+
+.container {
+  flex: 1;
+  width: 40%;
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  background: var(--white);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+h1 {
+  font-size: 1.5rem;
+  color: var(--microcash-green);
+  margin-bottom: 15px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+label {
+  font-size: 1rem;
+}
+
+input[type="text"] {
+  padding: 12px;
+  border: 2px solid var(--microcash-green);
+  border-radius: 4px;
+  font-size: 1rem;
+  width: 100%;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: var(--microcash-green);
+}
+
+button {
+  background: var(--microcash-green);
+  color: var(--white);
+  border: none;
+  border-radius: 4px;
+  padding: 14px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #2e9000;
+}
+
+.resultado {
+  margin-top: 20px;
+  background: #e6ffe6;
+  padding: 16px;
+  border-left: 4px solid var(--microcash-green);
+  border-radius: 4px;
+}
+
+.fundofooter {
+  background: url("bridge_green_.svg") no-repeat center;
+  background-size: cover;
+  min-height: 50px;
+  width: 100%;
+}
+
+.footer {
+  background: var(--microcash-green);
+  color: var(--white);
+  text-align: center;
+  font-size: 14px;
+  padding: 4px;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .container {
+    width: 80%;
+    padding: 15px;
+    margin: 15px auto;
+  }
+
+  h1 {
+    font-size: 1.25rem;
+  }
+
+  .logo img {
+    max-width: 200px;
+  }
+
+  .fundofooter {
+    min-height: 100px;
+    background-size: cover;
+  }
+}
+
+@media (min-width: 1200px) {
+  .container {
+    max-width: 800px;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+  }
+
+  .fundofooter {
+    min-height: 300px;
+  }
+}
